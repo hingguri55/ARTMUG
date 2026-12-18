@@ -84,7 +84,6 @@
       gap: 44px;
     }
 
-    /* 상단 프로필 박스 */
     .profile-intro-box {
       width: 100%;
       padding: 34px 28px;
@@ -163,7 +162,6 @@
       gap: 14px;
     }
 
-    /* 상단 중앙 정렬 제목 + 양옆 구분선 */
     .section-heading-row {
       display: flex;
       align-items: center;
@@ -204,7 +202,6 @@
       box-shadow: inset 0 0 0 1px dashed var(--accent-black);
     }
 
-    /* ================= 신청 양식 큰 박스 (이미지 스타일 깔끔한 1단 입력 양식) ================= */
     .inquiry-form-box {
       width: 100%;
       padding: 26px 24px;
@@ -495,7 +492,6 @@
       box-shadow: none;
     }
 
-    /* 필독 사항 큰 박스 및 아코디언 스타일 */
     .required-notice-box {
       width: 100%;
       min-height: 156px;
@@ -689,7 +685,6 @@
       border-radius: 8px;
     }
 
-    /* 관리자 모드: 필독 사항 폰트 강조 & 색상 변경 서식 툴바 */
     .notice-format-toolbar {
       display: none;
       flex-wrap: wrap;
@@ -777,7 +772,6 @@
       box-shadow: inset 0 0 0 1px dashed var(--accent-black);
     }
 
-    /* 관리자 모드에서만 노출되는 아코디언 항목 추가/삭제 툴바 */
     .accordion-admin-toolbar {
       display: none;
       align-items: center;
@@ -815,7 +809,6 @@
       cursor: not-allowed;
     }
 
-    /* 작업과정 큰 박스 및 가로 타임라인 스테퍼 */
     .process-main-box {
       width: 100%;
       min-height: 196px;
@@ -939,7 +932,6 @@
       box-shadow: inset 0 0 0 1px dashed var(--accent-black);
     }
 
-    /* 설명 분리 네모박스 (보유 아바타 / 개인작 공용) */
     .section-notice-box {
       width: 100%;
       padding: 18px 22px;
@@ -975,7 +967,6 @@
       box-shadow: inset 0 0 0 1px dashed var(--accent-black);
     }
 
-    /* 보유 아바타 메인 네모박스 (상단 통일 태그 + 5열 캐릭터 사진 그리드) */
     .owned-avatar-main-box {
       width: 100%;
       padding: 24px;
@@ -1080,13 +1071,8 @@
       transition: background-color 0.15s, color 0.15s, transform 0.15s;
     }
 
-    .owned-nav-arrow.prev {
-      left: 10px;
-    }
-
-    .owned-nav-arrow.next {
-      right: 10px;
-    }
+    .owned-nav-arrow.prev { left: 10px; }
+    .owned-nav-arrow.next { right: 10px; }
 
     .owned-nav-arrow:hover {
       background-color: var(--accent-black);
@@ -1094,9 +1080,7 @@
       color: #ffffff;
     }
 
-    .owned-nav-arrow.hidden {
-      display: none;
-    }
+    .owned-nav-arrow.hidden { display: none; }
 
     .owned-avatar-card {
       position: relative;
@@ -1112,14 +1096,8 @@
       transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
     }
 
-    .section-group.admin-active .owned-avatar-card {
-      cursor: pointer;
-    }
-
-    .section-group.admin-active .owned-avatar-card:hover {
-      border-color: var(--border-strong);
-    }
-
+    .section-group.admin-active .owned-avatar-card { cursor: pointer; }
+    .section-group.admin-active .owned-avatar-card:hover { border-color: var(--border-strong); }
     .section-group.admin-active .owned-avatar-card.selected {
       border-color: var(--accent-black);
       box-shadow: 0 0 0 2.5px rgba(120, 149, 168, 0.26);
@@ -1173,7 +1151,6 @@
       color: #ffffff;
     }
 
-    /* 메인 컨테이너 박스 */
     .main-box {
       position: relative;
       width: 100%;
@@ -1191,16 +1168,12 @@
       transition: border-color 0.2s, box-shadow 0.2s;
     }
 
-    .section-group.admin-active .main-box {
-      border-color: var(--border-strong);
-    }
-
+    .section-group.admin-active .main-box { border-color: var(--border-strong); }
     .section-group.admin-active.target-section .main-box {
       border-color: var(--accent-black);
       box-shadow: 0 0 0 3px rgba(120, 149, 168, 0.22);
     }
 
-    /* 상단 탭 영역 */
     .top-mini-box {
       margin-left: 8px;
       margin-bottom: 12px;
@@ -1239,7 +1212,6 @@
       font-weight: 700;
     }
 
-    /* 캐러셀 영역 */
     .carousel-stage {
       position: relative;
       width: 100%;
@@ -1258,7 +1230,6 @@
       justify-content: center;
     }
 
-    /* 양옆 블러 미리보기 카드 */
     .side-preview-card {
       position: absolute;
       top: 50%;
@@ -1298,9 +1269,7 @@
       transform: translate(9%, -50%) scale(0.95);
     }
 
-    .side-preview-card.hidden {
-      display: none;
-    }
+    .side-preview-card.hidden { display: none; }
 
     .side-preview-thumb {
       width: 100%;
@@ -1308,20 +1277,17 @@
       background-color: var(--bg-soft-gray);
       border-bottom: 1.5px solid var(--border-gray);
       overflow: hidden;
-    }
-
-    .side-preview-thumb {
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
+    /* FIXED: object-fit: cover so side previews always fill the box */
     .side-preview-thumb img {
       width: 100%;
-      height: auto;
-      max-width: none;
-      max-height: none;
-      flex-shrink: 0;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
       display: block;
     }
 
@@ -1337,7 +1303,6 @@
       text-overflow: ellipsis;
     }
 
-    /* 중앙 카드 래퍼 */
     .center-box-wrap {
       position: relative;
       z-index: 2;
@@ -1364,7 +1329,6 @@
       cursor: pointer;
     }
 
-    /* 퇴장 카드 */
     .outgoing-card {
       position: absolute;
       top: 0;
@@ -1430,12 +1394,12 @@
       transform: scale(1.045);
     }
 
+    /* FIXED: object-fit: cover so thumbnails fill container without gaps */
     .thumb-media-slot img.thumb-img {
       width: 100%;
-      height: auto;
-      max-width: none;
-      max-height: none;
-      flex-shrink: 0;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
       display: block;
     }
 
@@ -1447,7 +1411,6 @@
       padding: 0 16px;
     }
 
-    /* 관리자 모드: 좌측 상단 속성 선택기 */
     .edge-tag-selector {
       display: none;
       position: absolute;
@@ -1461,9 +1424,7 @@
       box-shadow: 0 4px 12px rgba(104, 132, 160, 0.14);
     }
 
-    .section-group.admin-active .edge-tag-selector {
-      display: flex;
-    }
+    .section-group.admin-active .edge-tag-selector { display: flex; }
 
     .edge-tag-btn {
       appearance: none;
@@ -1480,81 +1441,16 @@
       transition: background-color 0.15s, color 0.15s;
     }
 
-    .edge-tag-btn + .edge-tag-btn {
-      border-left: 1.5px solid var(--border-gray);
-    }
-
-    .edge-tag-btn:hover {
-      background-color: var(--bg-soft-gray);
-    }
-
+    .edge-tag-btn + .edge-tag-btn { border-left: 1.5px solid var(--border-gray); }
+    .edge-tag-btn:hover { background-color: var(--bg-soft-gray); }
     .edge-tag-btn.active {
       background-color: var(--accent-black);
       color: #ffffff;
       font-weight: 700;
     }
 
+    .thumb-pos-overlay { display: none; }
 
-    /* 관리자 모드: 썸네일 위치 조정 패널 */
-    .thumb-pos-overlay {
-      display: none;
-      position: absolute;
-      left: 12px;
-      bottom: 12px;
-      z-index: 6;
-      background-color: rgba(255, 255, 255, 0.94);
-      border: 1.5px solid var(--border-strong);
-      border-radius: 10px;
-      padding: 6px 10px;
-      box-shadow: 0 4px 12px rgba(104, 132, 160, 0.16);
-      align-items: center;
-      flex-wrap: wrap;
-      max-width: calc(100% - 24px);
-      gap: 5px;
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--text-black);
-    }
-
-    .section-group.admin-active .thumb-pos-overlay.has-image {
-      display: none;
-    }
-
-    .thumb-pos-btn {
-      appearance: none;
-      border: 1px solid var(--border-gray);
-      background-color: var(--bg-tint);
-      color: var(--text-black);
-      font-family: 'Paperlogy', sans-serif;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 6px;
-      border-radius: 6px;
-      cursor: pointer;
-      line-height: 1.1;
-      transition: background-color 0.14s, color 0.14s;
-    }
-
-    .thumb-pos-btn:hover {
-      background-color: var(--accent-black);
-      border-color: var(--accent-black);
-      color: #ffffff;
-    }
-
-    .thumb-pos-label {
-      font-size: 10.5px;
-      color: var(--text-muted);
-      min-width: 58px;
-      text-align: center;
-      user-select: none;
-    }
-
-    .section-group.admin-active .center-thumb-area.is-pos-dragging,
-    .section-group.admin-active .center-thumb-area.is-pos-dragging img.thumb-img {
-      cursor: grabbing !important;
-    }
-
-    /* 관리자 모드: 미디어 선택기 */
     .edge-media-selector {
       display: none;
       position: absolute;
@@ -1568,9 +1464,7 @@
       box-shadow: 0 4px 12px rgba(104, 132, 160, 0.14);
     }
 
-    .section-group.admin-active .edge-media-selector {
-      display: flex;
-    }
+    .section-group.admin-active .edge-media-selector { display: flex; }
 
     .edge-media-btn {
       appearance: none;
@@ -1587,16 +1481,9 @@
       transition: background-color 0.15s, color 0.15s;
     }
 
-    .edge-media-btn + .edge-media-btn {
-      border-left: 1.5px solid var(--border-gray);
-    }
+    .edge-media-btn + .edge-media-btn { border-left: 1.5px solid var(--border-gray); }
+    .edge-media-btn:hover { background-color: var(--accent-black); color: #ffffff; }
 
-    .edge-media-btn:hover {
-      background-color: var(--accent-black);
-      color: #ffffff;
-    }
-
-    /* 하단 이름 영역 */
     .center-caption-area {
       width: 100%;
       padding: 11px 16px;
@@ -1625,7 +1512,6 @@
       box-shadow: inset 0 0 0 1px dashed var(--accent-black);
     }
 
-    /* 좌우 화살표 */
     .nav-arrow-btn {
       position: absolute;
       top: 50%;
@@ -1660,9 +1546,7 @@
       color: var(--text-black);
     }
 
-    .nav-arrow-btn.hidden {
-      display: none;
-    }
+    .nav-arrow-btn.hidden { display: none; }
 
     .slide-indicator {
       margin-top: 14px;
@@ -1674,7 +1558,6 @@
       letter-spacing: 0.08em;
     }
 
-    /* 드래그 이동 가능한 공용 관리자 패널 */
     .admin-side-panel {
       display: none;
       position: fixed;
@@ -1708,9 +1591,7 @@
       user-select: none;
     }
 
-    .admin-panel-title:active {
-      cursor: grabbing;
-    }
+    .admin-panel-title:active { cursor: grabbing; }
 
     .title-left {
       display: flex;
@@ -1814,9 +1695,7 @@
       transition: background-color 0.2s;
     }
 
-    .btn-save:hover {
-      background-color: var(--accent-black-hover);
-    }
+    .btn-save:hover { background-color: var(--accent-black-hover); }
 
     .btn-close {
       width: 100%;
@@ -1832,12 +1711,8 @@
       transition: background-color 0.2s;
     }
 
-    .btn-close:hover {
-      background-color: #dce6f2;
-    }
+    .btn-close:hover { background-color: #dce6f2; }
 
-
-    /* 관리자 UI 내부 썸네일 위치/크기 조절 박스 */
     .admin-thumb-controls {
       display: none;
       flex-direction: column;
@@ -1847,9 +1722,7 @@
       border: 1px solid var(--border-gray);
       border-radius: 8px;
     }
-    .admin-thumb-controls.visible {
-      display: flex;
-    }
+    .admin-thumb-controls.visible { display: flex; }
     .admin-thumb-title {
       font-size: 11px;
       font-weight: 700;
@@ -1868,6 +1741,13 @@
       flex: 1;
       padding: 4px 0;
       font-size: 11px;
+      appearance: none;
+      border: 1px solid var(--border-gray);
+      background-color: var(--bg-surface);
+      color: var(--text-black);
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 700;
     }
     .admin-thumb-val {
       font-size: 10.5px;
@@ -1877,7 +1757,6 @@
       text-align: center;
     }
 
-    /* 큰 박스 내부 블러 오버레이 + 전후 비교 / 페이셜 모달 */
     .box-compare-backdrop {
       display: none;
       position: absolute;
@@ -1891,9 +1770,7 @@
       justify-content: center;
     }
 
-    .box-compare-backdrop.open {
-      display: flex;
-    }
+    .box-compare-backdrop.open { display: flex; }
 
     .compare-modal-card {
       --split: 50%;
@@ -2006,9 +1883,7 @@
       height: 100%;
     }
 
-    .compare-ba-view.hidden {
-      display: none;
-    }
+    .compare-ba-view.hidden { display: none; }
 
     .compare-facial-view {
       display: none;
@@ -2019,9 +1894,7 @@
       cursor: default;
     }
 
-    .compare-facial-view.active {
-      display: flex;
-    }
+    .compare-facial-view.active { display: flex; }
 
     .facial-video {
       width: 100%;
@@ -2104,126 +1977,45 @@
     }
 
     @media (max-width: 820px) {
-      .owned-avatar-page {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-      }
+      .owned-avatar-page { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
 
     @media (max-width: 680px) {
-      .page-sections-wrapper {
-        gap: 36px;
-      }
-      .profile-intro-box {
-        padding: 26px 16px;
-        border-radius: 14px;
-      }
-      .profile-name-field {
-        font-size: 36px;
-      }
-      .profile-bio-field {
-        font-size: 13.5px;
-      }
-      .required-notice-box {
-        min-height: 128px;
-        padding: 16px 14px;
-        border-radius: 14px;
-      }
-      .inquiry-form-box {
-        padding: 16px 14px;
-        border-radius: 14px;
-      }
-      .accordion-header {
-        padding: 12px 13px;
-      }
-      .accordion-title {
-        font-size: 13px;
-      }
-      .accordion-content {
-        font-size: 12.5px;
-        padding: 10px 13px 14px;
-      }
-      .process-main-box {
-        min-height: 176px;
-        padding: 26px 16px;
-        border-radius: 14px;
-      }
-      .section-notice-box,
-      .owned-avatar-main-box {
-        padding: 16px;
-        border-radius: 14px;
-      }
-      .process-steps-grid {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px 8px;
-      }
-      .process-step-card:not(:last-child)::after {
-        display: none;
-      }
-      .process-step-badge {
-        width: 34px;
-        height: 34px;
-        font-size: 11.5px;
-        margin-bottom: 9px;
-      }
-      .process-step-title {
-        font-size: 12.5px;
-      }
-      .process-step-desc {
-        font-size: 10.5px;
-      }
-      .owned-avatar-page {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 10px;
-      }
-      .owned-nav-arrow {
-        width: 28px;
-        height: 28px;
-        font-size: 17px;
-      }
-      .status-notice-box {
-        font-size: 12.5px;
-      }
-      .main-box {
-        min-height: 460px;
-        padding: 22px 12px 30px;
-        border-radius: 14px;
-      }
-      .carousel-stage,
-      .section-group[data-section="personal"] .carousel-stage {
-        margin-top: 28px;
-      }
-      .side-preview-card {
-        display: none;
-      }
-      .center-box-wrap {
-        max-width: calc(100% - 48px);
-      }
-      .center-thumb-area,
-      .side-preview-thumb {
-        height: 220px;
-      }
-      .nav-arrow-btn {
-        width: 24px;
-        height: 36px;
-        font-size: 22px;
-      }
+      .page-sections-wrapper { gap: 36px; }
+      .profile-intro-box { padding: 26px 16px; border-radius: 14px; }
+      .profile-name-field { font-size: 36px; }
+      .profile-bio-field { font-size: 13.5px; }
+      .required-notice-box { min-height: 128px; padding: 16px 14px; border-radius: 14px; }
+      .inquiry-form-box { padding: 16px 14px; border-radius: 14px; }
+      .accordion-header { padding: 12px 13px; }
+      .accordion-title { font-size: 13px; }
+      .accordion-content { font-size: 12.5px; padding: 10px 13px 14px; }
+      .process-main-box { min-height: 176px; padding: 26px 16px; border-radius: 14px; }
+      .section-notice-box, .owned-avatar-main-box { padding: 16px; border-radius: 14px; }
+      .process-steps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 8px; }
+      .process-step-card:not(:last-child)::after { display: none; }
+      .process-step-badge { width: 34px; height: 34px; font-size: 11.5px; margin-bottom: 9px; }
+      .process-step-title { font-size: 12.5px; }
+      .process-step-desc { font-size: 10.5px; }
+      .owned-avatar-page { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+      .owned-nav-arrow { width: 28px; height: 28px; font-size: 17px; }
+      .status-notice-box { font-size: 12.5px; }
+      /* FIXED: remove excessive min-height on mobile */
+      .main-box { min-height: auto; padding: 22px 12px 26px; border-radius: 14px; }
+      .carousel-stage, .section-group[data-section="personal"] .carousel-stage { margin-top: 28px; }
+      .side-preview-card { display: none; }
+      .center-box-wrap { max-width: calc(100% - 48px); }
+      .center-thumb-area, .side-preview-thumb { height: 220px; }
+      .nav-arrow-btn { width: 24px; height: 36px; font-size: 22px; }
       .nav-arrow-btn.prev-btn { left: -24px; }
       .nav-arrow-btn.next-btn { right: -24px; }
-      .compare-modal-card {
-        width: min(350px, 100%);
-        padding: 9px 10px 11px;
-        border-radius: 14px;
-      }
-      .compare-stage {
-        max-height: 318px;
-      }
+      .compare-modal-card { width: min(350px, 100%); padding: 9px 10px 11px; border-radius: 14px; }
+      .compare-stage { max-height: 318px; }
     }
   </style>
 </head>
 <body class="">
 
-  <!-- 공용 드래그 관리자 패널 -->
   <aside class="admin-side-panel" id="adminSidePanel">
     <div class="admin-panel-title" id="adminDragHandle" title="꾹 눌러서 위치 이동">
       <span class="title-left">관리자 모드</span>
@@ -2272,14 +2064,12 @@
   </aside>
 
   <main class="page-sections-wrapper">
-    <!-- ================= 0. 상단 이름 & 자기소개 박스 ================= -->
     <header class="profile-intro-box" id="profileIntroBox" aria-label="이름 및 자기소개">
       <div class="profile-name-field" id="profileNameField" contenteditable="false" title="클릭하여 관리자 모드 전환">Hingguri55</div>
       <div class="profile-divider" aria-hidden="true"></div>
       <p class="profile-bio-field" id="profileBioField" contenteditable="false">믿고 맡겨 주신 만큼 최선을 다해 작업하겠습니다</p>
     </header>
 
-    <!-- ================= 1. 필독 사항 섹션 (아코디언 구조) ================= -->
     <section class="section-group" id="requiredNoticeSection" data-section="required-notice" aria-label="필독 사항">
       <div class="section-heading-row">
         <h3 class="portfolio-title" id="requiredNoticeTitle" contenteditable="false">필독 사항</h3>
@@ -2313,7 +2103,6 @@
       </div>
     </section>
 
-    <!-- ================= 2. 작업과정 섹션 ================= -->
     <section class="section-group" id="processSection" data-section="process" aria-label="작업과정">
       <div class="section-heading-row">
         <h3 class="portfolio-title" id="processSectionTitle" contenteditable="false">작업과정</h3>
@@ -2324,7 +2113,6 @@
       </div>
     </section>
 
-    <!-- ================= 3. 보유 아바타 섹션 ================= -->
     <section class="section-group" id="ownedAvatarsSection" data-section="owned" aria-label="보유 아바타">
       <div class="section-heading-row">
         <h3 class="portfolio-title" id="ownedAvatarsTitle" contenteditable="false">보유 아바타</h3>
@@ -2344,7 +2132,6 @@
       </div>
     </section>
 
-    <!-- ================= 4. 포트폴리오 섹션 ================= -->
     <section class="section-group" id="portfolioSection" data-section="portfolio">
       <div class="section-heading-row">
         <h3 class="portfolio-title" data-role="title" contenteditable="false">포트폴리오</h3>
@@ -2360,9 +2147,9 @@
         <div class="carousel-stage">
           <div class="carousel-viewport">
             <div class="side-preview-card prev-card" data-role="prev-card" aria-hidden="true">
-          <div class="side-preview-thumb"><img src="https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/yoozy.png?raw=true" alt="" style="object-position: 50% 50%; transform: translate(0%, 0%) scale(1); transform-origin: center center;"></div>
-          <div class="side-preview-name">yozzy님</div>
-        </div>
+              <div class="side-preview-thumb"><img src="https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/yoozy.png?raw=true" alt="" style="object-position: 50% 50%; transform: scale(1); transform-origin: 50% 50%;"></div>
+              <div class="side-preview-name">yozzy님</div>
+            </div>
 
             <div class="center-box-wrap" data-role="center-wrap">
               <button type="button" class="nav-arrow-btn prev-btn" data-role="prev-btn" aria-label="이전 박스">‹</button>
@@ -2372,46 +2159,14 @@
                     <button type="button" class="edge-tag-btn active" data-tag="female">여캐</button>
                     <button type="button" class="edge-tag-btn" data-tag="male">남캐</button>
                   </div>
-                  <div class="thumb-media-slot" data-role="thumb-slot"><img class="thumb-img" src="https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%8B%A8%EB%A7%9D%EC%B0%8C.png?raw=true" alt="포트폴리오 썸네일" style="object-position: 50% 50%; transform: translate(0%, 0%) scale(1); transform-origin: center center;"></div>
+                  <div class="thumb-media-slot" data-role="thumb-slot"><img class="thumb-img" src="https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%8B%A8%EB%A7%9D%EC%B0%8C.png?raw=true" alt="포트폴리오 썸네일" style="object-position: 50% 50%; transform: scale(1); transform-origin: 50% 50%;"></div>
                   <div class="edge-media-selector" data-role="media-selector">
                     <button type="button" class="edge-media-btn" data-media="thumb">썸네일</button>
                     <button type="button" class="edge-media-btn" data-media="before">비포</button>
                     <button type="button" class="edge-media-btn" data-media="after">에프터</button>
                     <button type="button" class="edge-media-btn" data-media="facial">페이셜</button>
                   </div>
-                <div class="thumb-pos-overlay has-image">
-            <span>위치</span>
-            <button type="button" class="thumb-pos-btn" data-pos="up" title="위로">↑</button>
-            <button type="button" class="thumb-pos-btn" data-pos="down" title="아래로">↓</button>
-            <button type="button" class="thumb-pos-btn" data-pos="left" title="왼쪽">←</button>
-            <button type="button" class="thumb-pos-btn" data-pos="right" title="오른쪽">→</button>
-            <span class="thumb-pos-label" data-role="pos-label">50% / 50%</span>
-            <button type="button" class="thumb-pos-btn" data-pos="reset" title="중앙 초기화">중앙</button>
-          </div><div class="thumb-pos-overlay">
-            <span>위치</span>
-            <button type="button" class="thumb-pos-btn" data-pos="up" title="위로">↑</button>
-            <button type="button" class="thumb-pos-btn" data-pos="down" title="아래로">↓</button>
-            <button type="button" class="thumb-pos-btn" data-pos="left" title="왼쪽">←</button>
-            <button type="button" class="thumb-pos-btn" data-pos="right" title="오른쪽">→</button>
-            <span class="thumb-pos-label" data-role="pos-label">50% / 50%</span>
-            <span style="margin-left:4px;">크기</span>
-            <button type="button" class="thumb-pos-btn" data-scale="down" title="축소">-</button>
-            <span class="thumb-pos-label" data-role="scale-label" style="min-width:36px;">100%</span>
-            <button type="button" class="thumb-pos-btn" data-scale="up" title="확대">+</button>
-            <button type="button" class="thumb-pos-btn" data-pos="reset" title="중앙/100% 초기화">초기화</button>
-          </div><div class="thumb-pos-overlay">
-            <span>위치</span>
-            <button type="button" class="thumb-pos-btn" data-pos="up" title="위로">↑</button>
-            <button type="button" class="thumb-pos-btn" data-pos="down" title="아래로">↓</button>
-            <button type="button" class="thumb-pos-btn" data-pos="left" title="왼쪽">←</button>
-            <button type="button" class="thumb-pos-btn" data-pos="right" title="오른쪽">→</button>
-            <span class="thumb-pos-label" data-role="pos-label">50% / 50%</span>
-            <span style="margin-left:4px;">크기</span>
-            <button type="button" class="thumb-pos-btn" data-scale="down" title="축소">-</button>
-            <span class="thumb-pos-label" data-role="scale-label" style="min-width:36px;">100%</span>
-            <button type="button" class="thumb-pos-btn" data-scale="up" title="확대">+</button>
-            <button type="button" class="thumb-pos-btn" data-pos="reset" title="중앙/100% 초기화">초기화</button>
-          </div></div>
+                </div>
                 <div class="center-caption-area" data-role="caption-area">
                   <div class="name-input-field" data-role="name-field" contenteditable="false">단망찌님</div>
                 </div>
@@ -2420,16 +2175,16 @@
             </div>
 
             <div class="side-preview-card next-card" data-role="next-card" aria-hidden="true">
-          <div class="side-preview-thumb"><img src="https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%8B%A8%EC%B2%AD%EC%9B%94.png?raw=true" alt="" style="object-position: 50% 50%; transform: translate(0%, 0%) scale(1); transform-origin: center center;"></div>
-          <div class="side-preview-name">단청월님</div>
-        </div>
+              <div class="side-preview-thumb"><img src="https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%8B%A8%EC%B2%AD%EC%9B%94.png?raw=true" alt="" style="object-position: 50% 50%; transform: scale(1); transform-origin: 50% 50%;"></div>
+              <div class="side-preview-name">단청월님</div>
+            </div>
           </div>
         </div>
 
         <div class="slide-indicator" data-role="indicator">1 / 13</div>
 
         <div class="box-compare-backdrop" data-role="compare-backdrop">
-          <div class="compare-modal-card" data-role="compare-card" role="dialog" aria-modal="true" aria-label="전후 비교 및 페이셜" style="--split: 90.92%;">
+          <div class="compare-modal-card" data-role="compare-card" role="dialog" aria-modal="true" aria-label="전후 비교 및 페이셜" style="--split: 50%;">
             <div class="compare-modal-header">
               <div class="compare-mode-tabs" role="tablist" aria-label="보기 모드">
                 <button type="button" class="compare-mode-btn active" data-mode="ba">B/A</button>
@@ -2442,8 +2197,8 @@
               <div class="compare-ba-view" data-role="ba-view">
                 <span class="compare-label before-label">BEFORE</span>
                 <span class="compare-label after-label">AFTER</span>
-                <div class="compare-layer-after" data-role="after-layer"><img src="https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%8B%A8%EB%A7%9D%EC%B0%8C.png?raw=true" alt="단망찌님"></div>
-                <div class="compare-layer-before" data-role="before-layer"><img src="https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true" alt="단망찌님"></div>
+                <div class="compare-layer-after" data-role="after-layer"></div>
+                <div class="compare-layer-before" data-role="before-layer"></div>
                 <div class="compare-divider"></div>
               </div>
               <div class="compare-facial-view" data-role="facial-view"></div>
@@ -2455,7 +2210,6 @@
       </div>
     </section>
 
-    <!-- ================= 5. 개인작 섹션 ================= -->
     <section class="section-group" id="personalSection" data-section="personal">
       <div class="section-heading-row">
         <h3 class="portfolio-title" data-role="title" contenteditable="false">개인작</h3>
@@ -2475,9 +2229,9 @@
         <div class="carousel-stage">
           <div class="carousel-viewport">
             <div class="side-preview-card prev-card hidden" data-role="prev-card" aria-hidden="true">
-          <div class="side-preview-thumb"><img src="https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%8B%9C%EB%82%98%EB%85%B8D.png?raw=true" alt="" style="object-position: 50% 50%; transform: translate(0%, 0%) scale(1); transform-origin: center center;"></div>
-          <div class="side-preview-name">개인작07 · 시니노</div>
-        </div>
+              <div class="side-preview-thumb"></div>
+              <div class="side-preview-name"></div>
+            </div>
 
             <div class="center-box-wrap" data-role="center-wrap">
               <button type="button" class="nav-arrow-btn prev-btn hidden" data-role="prev-btn" aria-label="이전 박스">‹</button>
@@ -2494,39 +2248,7 @@
                     <button type="button" class="edge-media-btn" data-media="after">에프터</button>
                     <button type="button" class="edge-media-btn" data-media="facial">페이셜</button>
                   </div>
-                <div class="thumb-pos-overlay">
-            <span>위치</span>
-            <button type="button" class="thumb-pos-btn" data-pos="up" title="위로">↑</button>
-            <button type="button" class="thumb-pos-btn" data-pos="down" title="아래로">↓</button>
-            <button type="button" class="thumb-pos-btn" data-pos="left" title="왼쪽">←</button>
-            <button type="button" class="thumb-pos-btn" data-pos="right" title="오른쪽">→</button>
-            <span class="thumb-pos-label" data-role="pos-label">50% / 50%</span>
-            <button type="button" class="thumb-pos-btn" data-pos="reset" title="중앙 초기화">중앙</button>
-          </div><div class="thumb-pos-overlay">
-            <span>위치</span>
-            <button type="button" class="thumb-pos-btn" data-pos="up" title="위로">↑</button>
-            <button type="button" class="thumb-pos-btn" data-pos="down" title="아래로">↓</button>
-            <button type="button" class="thumb-pos-btn" data-pos="left" title="왼쪽">←</button>
-            <button type="button" class="thumb-pos-btn" data-pos="right" title="오른쪽">→</button>
-            <span class="thumb-pos-label" data-role="pos-label">50% / 50%</span>
-            <span style="margin-left:4px;">크기</span>
-            <button type="button" class="thumb-pos-btn" data-scale="down" title="축소">-</button>
-            <span class="thumb-pos-label" data-role="scale-label" style="min-width:36px;">100%</span>
-            <button type="button" class="thumb-pos-btn" data-scale="up" title="확대">+</button>
-            <button type="button" class="thumb-pos-btn" data-pos="reset" title="중앙/100% 초기화">초기화</button>
-          </div><div class="thumb-pos-overlay">
-            <span>위치</span>
-            <button type="button" class="thumb-pos-btn" data-pos="up" title="위로">↑</button>
-            <button type="button" class="thumb-pos-btn" data-pos="down" title="아래로">↓</button>
-            <button type="button" class="thumb-pos-btn" data-pos="left" title="왼쪽">←</button>
-            <button type="button" class="thumb-pos-btn" data-pos="right" title="오른쪽">→</button>
-            <span class="thumb-pos-label" data-role="pos-label">50% / 50%</span>
-            <span style="margin-left:4px;">크기</span>
-            <button type="button" class="thumb-pos-btn" data-scale="down" title="축소">-</button>
-            <span class="thumb-pos-label" data-role="scale-label" style="min-width:36px;">100%</span>
-            <button type="button" class="thumb-pos-btn" data-scale="up" title="확대">+</button>
-            <button type="button" class="thumb-pos-btn" data-pos="reset" title="중앙/100% 초기화">초기화</button>
-          </div></div>
+                </div>
                 <div class="center-caption-area" data-role="caption-area">
                   <div class="name-input-field" data-role="name-field" contenteditable="false"></div>
                 </div>
@@ -2535,16 +2257,16 @@
             </div>
 
             <div class="side-preview-card next-card hidden" data-role="next-card" aria-hidden="true">
-          <div class="side-preview-thumb"><img src="https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A7%88%EB%88%84%EC%B9%B4B.png?raw=true" alt="" style="object-position: 50% 50%; transform: translate(0%, 0%) scale(1); transform-origin: center center;"></div>
-          <div class="side-preview-name">개인작02 · 마누카</div>
-        </div>
+              <div class="side-preview-thumb"></div>
+              <div class="side-preview-name"></div>
+            </div>
           </div>
         </div>
 
         <div class="slide-indicator" data-role="indicator">0 / 0</div>
 
         <div class="box-compare-backdrop" data-role="compare-backdrop">
-          <div class="compare-modal-card" data-role="compare-card" role="dialog" aria-modal="true" aria-label="전후 비교 및 페이셜" style="--split: 25.75%;">
+          <div class="compare-modal-card" data-role="compare-card" role="dialog" aria-modal="true" aria-label="전후 비교 및 페이셜" style="--split: 50%;">
             <div class="compare-modal-header">
               <div class="compare-mode-tabs" role="tablist" aria-label="보기 모드">
                 <button type="button" class="compare-mode-btn active" data-mode="ba">B/A</button>
@@ -2557,11 +2279,11 @@
               <div class="compare-ba-view" data-role="ba-view">
                 <span class="compare-label before-label">BEFORE</span>
                 <span class="compare-label after-label">AFTER</span>
-                <div class="compare-layer-after" data-role="after-layer"><img src="https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2006.png?raw=true" alt="개인작06 · 마누카"></div>
-                <div class="compare-layer-before" data-role="before-layer"><img src="https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A7%88%EB%88%84%EC%B9%B4.png?raw=true" alt="개인작06 · 마누카"></div>
+                <div class="compare-layer-after" data-role="after-layer"></div>
+                <div class="compare-layer-before" data-role="before-layer"></div>
                 <div class="compare-divider"></div>
               </div>
-              <div class="compare-facial-view" data-role="facial-view"><span class="compare-placeholder">영상 준비 중입니다</span></div>
+              <div class="compare-facial-view" data-role="facial-view"></div>
             </div>
 
             <p class="compare-helper-text" data-role="helper-text">마우스를 좌우로 움직여서 비교해 보세요</p>
@@ -2570,7 +2292,6 @@
       </div>
     </section>
 
-    <!-- ================= 6. 신청 양식 섹션 ================= -->
     <section class="section-group" id="inquiryFormSection" data-section="inquiry-form" aria-label="신청 양식">
       <div class="section-heading-row">
         <h3 class="portfolio-title" id="inquiryFormTitle" contenteditable="false">문의 양식</h3>
@@ -2739,7 +2460,6 @@
       return copied;
     }
 
-    /* ================= 신청 양식 섹션 컨트롤러 (이미지 기반 1단 양식 + 관리자 편집) ================= */
     class InquiryFormSection {
       constructor() {
         this.id = "inquiry-form";
@@ -2955,7 +2675,7 @@
             radioGroup.setAttribute("aria-label", item.label);
 
             const opts = Array.isArray(item.options) && item.options.length > 0 ? item.options : ["예", "아니오"];
-            opts.forEach((optText, optIdx) => {
+            opts.forEach((optText) => {
               const optLabel = document.createElement("label");
               optLabel.className = "inquiry-radio-option";
 
@@ -3248,7 +2968,6 @@
       });
     }
 
-    /* ================= 1. 필독 사항 아코디언 컨트롤러 ================= */
     class RequiredNoticeAccordionSection {
       constructor(initialItems) {
         this.id = "required-notice";
@@ -3284,7 +3003,6 @@
             }
           } catch (_) {}
         }
-
       }
 
       isInsideNoticeEditable(node) {
@@ -3367,25 +3085,15 @@
         if (!range) return;
 
         if (commandType === "bold") {
-          try {
-            document.execCommand("bold", false, null);
-          } catch (_) {
-            this.wrapRangeWithSpan(range, (span) => {
-              span.style.fontWeight = "800";
-            });
+          try { document.execCommand("bold", false, null); } catch (_) {
+            this.wrapRangeWithSpan(range, (span) => { span.style.fontWeight = "800"; });
           }
         } else if (commandType === "underline") {
-          try {
-            document.execCommand("underline", false, null);
-          } catch (_) {
-            this.wrapRangeWithSpan(range, (span) => {
-              span.style.textDecoration = "underline";
-            });
+          try { document.execCommand("underline", false, null); } catch (_) {
+            this.wrapRangeWithSpan(range, (span) => { span.style.textDecoration = "underline"; });
           }
         } else if (commandType === "highlight") {
-          try {
-            document.execCommand("hiliteColor", false, "#fff099");
-          } catch (_) {
+          try { document.execCommand("hiliteColor", false, "#fff099"); } catch (_) {
             this.wrapRangeWithSpan(range, (span) => {
               span.style.backgroundColor = "#fff099";
               span.style.padding = "0 2px";
@@ -3393,12 +3101,8 @@
             });
           }
         } else if (commandType === "color" && colorValue) {
-          try {
-            document.execCommand("foreColor", false, colorValue);
-          } catch (_) {
-            this.wrapRangeWithSpan(range, (span) => {
-              span.style.color = colorValue;
-            });
+          try { document.execCommand("foreColor", false, colorValue); } catch (_) {
+            this.wrapRangeWithSpan(range, (span) => { span.style.color = colorValue; });
           }
         } else if (commandType === "resetColor") {
           try {
@@ -3451,9 +3155,7 @@
         this.render();
 
         const titles = this.listEl.querySelectorAll(".accordion-title");
-        if (titles[this.selectedIndex]) {
-          titles[this.selectedIndex].focus();
-        }
+        if (titles[this.selectedIndex]) titles[this.selectedIndex].focus();
       }
 
       deleteAccordionItem(targetIdx = null) {
@@ -3652,31 +3354,18 @@
 
         if (noticeFormatToolbar) {
           noticeFormatToolbar.addEventListener("mousedown", (e) => {
-            if (e.target.tagName !== "INPUT") {
-              e.preventDefault();
-            }
+            if (e.target.tagName !== "INPUT") e.preventDefault();
           });
         }
 
         if (formatBoldBtn) {
-          formatBoldBtn.addEventListener("click", (e) => {
-            e.stopPropagation();
-            this.applyFormatCommand("bold");
-          });
+          formatBoldBtn.addEventListener("click", (e) => { e.stopPropagation(); this.applyFormatCommand("bold"); });
         }
-
         if (formatUnderlineBtn) {
-          formatUnderlineBtn.addEventListener("click", (e) => {
-            e.stopPropagation();
-            this.applyFormatCommand("underline");
-          });
+          formatUnderlineBtn.addEventListener("click", (e) => { e.stopPropagation(); this.applyFormatCommand("underline"); });
         }
-
         if (formatHighlightBtn) {
-          formatHighlightBtn.addEventListener("click", (e) => {
-            e.stopPropagation();
-            this.applyFormatCommand("highlight");
-          });
+          formatHighlightBtn.addEventListener("click", (e) => { e.stopPropagation(); this.applyFormatCommand("highlight"); });
         }
 
         this.root.querySelectorAll(".color-swatch-btn").forEach((swatchBtn) => {
@@ -3693,9 +3382,7 @@
         });
 
         if (formatCustomColorInput) {
-          formatCustomColorInput.addEventListener("mousedown", () => {
-            this.captureSelection();
-          });
+          formatCustomColorInput.addEventListener("mousedown", () => { this.captureSelection(); });
           formatCustomColorInput.addEventListener("input", (e) => {
             e.stopPropagation();
             this.applyFormatCommand("color", formatCustomColorInput.value);
@@ -3703,23 +3390,14 @@
         }
 
         if (formatResetColorBtn) {
-          formatResetColorBtn.addEventListener("click", (e) => {
-            e.stopPropagation();
-            this.applyFormatCommand("resetColor");
-          });
+          formatResetColorBtn.addEventListener("click", (e) => { e.stopPropagation(); this.applyFormatCommand("resetColor"); });
         }
 
         if (accordionAddBtn) {
-          accordionAddBtn.addEventListener("click", (e) => {
-            e.stopPropagation();
-            this.addAccordionItem();
-          });
+          accordionAddBtn.addEventListener("click", (e) => { e.stopPropagation(); this.addAccordionItem(); });
         }
         if (accordionDelBtn) {
-          accordionDelBtn.addEventListener("click", (e) => {
-            e.stopPropagation();
-            this.deleteAccordionItem();
-          });
+          accordionDelBtn.addEventListener("click", (e) => { e.stopPropagation(); this.deleteAccordionItem(); });
         }
       }
     }
@@ -3744,9 +3422,7 @@
         if (!saved) return;
         try {
           const data = JSON.parse(saved);
-          if (typeof data.title === "string" && data.title.trim()) {
-            this.titleEl.textContent = data.title;
-          }
+          if (typeof data.title === "string" && data.title.trim()) this.titleEl.textContent = data.title;
           if (Array.isArray(data.items) && data.items.length > 0) {
             this.items = data.items.map((entry) => ({
               title: typeof entry?.title === "string" ? entry.title : "작업 단계",
@@ -3762,22 +3438,15 @@
           if (!this.items[idx]) return;
           const titleNode = card.querySelector(".process-step-title");
           const descNode = card.querySelector(".process-step-desc");
-          if (titleNode) {
-            this.items[idx].title = (titleNode.innerText || "").replace(/\n+/g, " ").trim() || "작업 단계";
-          }
-          if (descNode) {
-            this.items[idx].desc = (descNode.innerText || "").trim();
-          }
+          if (titleNode) this.items[idx].title = (titleNode.innerText || "").replace(/\n+/g, " ").trim() || "작업 단계";
+          if (descNode) this.items[idx].desc = (descNode.innerText || "").trim();
         });
       }
 
       addStepItem() {
         if (!this.isAdmin) return;
         this.syncStepsFromDom();
-        this.items.push({
-          title: "새 단계",
-          desc: ""
-        });
+        this.items.push({ title: "새 단계", desc: "" });
         this.selectedIndex = this.items.length - 1;
         this.render();
         const cards = this.gridEl.querySelectorAll(".process-step-card .process-step-title");
@@ -3794,9 +3463,7 @@
       }
 
       render() {
-        if (this.selectedIndex >= this.items.length) {
-          this.selectedIndex = Math.max(0, this.items.length - 1);
-        }
+        if (this.selectedIndex >= this.items.length) this.selectedIndex = Math.max(0, this.items.length - 1);
 
         this.gridEl.innerHTML = "";
         this.items.forEach((step, idx) => {
@@ -3818,10 +3485,7 @@
           });
 
           titleEl.addEventListener("keydown", (e) => {
-            if (this.isAdmin && e.key === "Enter") {
-              e.preventDefault();
-              titleEl.blur();
-            }
+            if (this.isAdmin && e.key === "Enter") { e.preventDefault(); titleEl.blur(); }
           });
 
           titleEl.addEventListener("blur", () => {
@@ -3916,22 +3580,15 @@
         return 5;
       }
 
-      getTwoRowCapacity() {
-        return this.getColumnsCount() * 2;
-      }
+      getTwoRowCapacity() { return this.getColumnsCount() * 2; }
 
       getSlidePages() {
         const cap = this.getTwoRowCapacity();
-        if (this.items.length <= cap) {
-          return [this.items.map((item, idx) => ({ item, idx }))];
-        }
+        if (this.items.length <= cap) return [this.items.map((item, idx) => ({ item, idx }))];
         const pages = [];
         pages.push(this.items.slice(0, cap).map((item, idx) => ({ item, idx })));
         for (let start = cap; start < this.items.length; start += cap) {
-          pages.push(this.items.slice(start, start + cap).map((item, offset) => ({
-            item,
-            idx: start + offset
-          })));
+          pages.push(this.items.slice(start, start + cap).map((item, offset) => ({ item, idx: start + offset })));
         }
         return pages;
       }
@@ -3964,12 +3621,8 @@
       syncArrowButtons() {
         const pages = this.getSlidePages();
         const hasOverflow = pages.length > 1;
-        if (this.prevBtn) {
-          this.prevBtn.classList.toggle("hidden", !hasOverflow || this.slideIndex <= 0);
-        }
-        if (this.nextBtn) {
-          this.nextBtn.classList.toggle("hidden", !hasOverflow || this.slideIndex >= pages.length - 1);
-        }
+        if (this.prevBtn) this.prevBtn.classList.toggle("hidden", !hasOverflow || this.slideIndex <= 0);
+        if (this.nextBtn) this.nextBtn.classList.toggle("hidden", !hasOverflow || this.slideIndex >= pages.length - 1);
       }
 
       loadFromStorage() {
@@ -3977,12 +3630,8 @@
         if (!saved) return;
         try {
           const data = JSON.parse(saved);
-          if (typeof data.title === "string" && data.title.trim()) {
-            this.titleEl.textContent = data.title;
-          }
-          if (typeof data.notice === "string") {
-            this.noticeEl.innerHTML = data.notice;
-          }
+          if (typeof data.title === "string" && data.title.trim()) this.titleEl.textContent = data.title;
+          if (typeof data.notice === "string") this.noticeEl.innerHTML = data.notice;
           if (Array.isArray(data.items) && data.items.length > 0) {
             this.items = data.items.map((entry) => ({
               name: typeof entry?.name === "string" ? entry.name : "아바타",
@@ -4055,10 +3704,7 @@
         editBtn.type = "button";
         editBtn.className = "owned-card-edit-btn";
         editBtn.textContent = "사진";
-        editBtn.addEventListener("click", (e) => {
-          e.stopPropagation();
-          this.editAvatarImage(idx);
-        });
+        editBtn.addEventListener("click", (e) => { e.stopPropagation(); this.editAvatarImage(idx); });
         card.appendChild(editBtn);
 
         card.addEventListener("click", () => {
@@ -4074,17 +3720,13 @@
       renderTrack() {
         if (!this.trackEl) return;
         const pages = this.getSlidePages();
-        if (this.slideIndex >= pages.length) {
-          this.slideIndex = Math.max(0, pages.length - 1);
-        }
+        if (this.slideIndex >= pages.length) this.slideIndex = Math.max(0, pages.length - 1);
 
         this.trackEl.innerHTML = "";
         pages.forEach((pageEntries) => {
           const pageEl = document.createElement("div");
           pageEl.className = "owned-avatar-page";
-          pageEntries.forEach(({ item, idx }) => {
-            pageEl.appendChild(this.buildCardElement(item, idx));
-          });
+          pageEntries.forEach(({ item, idx }) => pageEl.appendChild(this.buildCardElement(item, idx)));
           this.trackEl.appendChild(pageEl);
         });
 
@@ -4093,9 +3735,7 @@
       }
 
       render() {
-        if (this.selectedIndex >= this.items.length) {
-          this.selectedIndex = Math.max(0, this.items.length - 1);
-        }
+        if (this.selectedIndex >= this.items.length) this.selectedIndex = Math.max(0, this.items.length - 1);
 
         this.tagRow.innerHTML = "";
         this.items.forEach((item, idx) => {
@@ -4121,10 +3761,7 @@
           });
 
           chip.addEventListener("keydown", (e) => {
-            if (this.isAdmin && e.key === "Enter") {
-              e.preventDefault();
-              chip.blur();
-            }
+            if (this.isAdmin && e.key === "Enter") { e.preventDefault(); chip.blur(); }
           });
 
           chip.addEventListener("blur", () => {
@@ -4138,7 +3775,6 @@
         });
 
         this.renderTrack();
-
         if (targetController === this) syncDeleteButtonState();
       }
 
@@ -4174,21 +3810,9 @@
         this.root.addEventListener("mousedown", () => {
           if (this.isAdmin) setTargetSection(this);
         });
-        if (this.prevBtn) {
-          this.prevBtn.addEventListener("click", (e) => {
-            e.stopPropagation();
-            this.moveSlide(-1);
-          });
-        }
-        if (this.nextBtn) {
-          this.nextBtn.addEventListener("click", (e) => {
-            e.stopPropagation();
-            this.moveSlide(1);
-          });
-        }
-        window.addEventListener("resize", () => {
-          this.renderTrack();
-        });
+        if (this.prevBtn) this.prevBtn.addEventListener("click", (e) => { e.stopPropagation(); this.moveSlide(-1); });
+        if (this.nextBtn) this.nextBtn.addEventListener("click", (e) => { e.stopPropagation(); this.moveSlide(1); });
+        window.addEventListener("resize", () => this.renderTrack());
       }
     }
 
@@ -4300,12 +3924,12 @@
       }
 
       buildThumbMarkup(src, isFilteredEmpty = false, posX = 50, posY = 50, scale = 1) {
-        const px = typeof posX === "number" ? posX : 50;
-        const py = typeof posY === "number" ? posY : 50;
-        const sc = typeof scale === "number" ? scale : 1;
-        const tx = px - 50;
-        const ty = py - 50;
-        if (src) return `<img class="thumb-img" src="${src}" alt="${this.label} 썸네일" style="object-position: 50% 50%; transform: translate(${tx}%, ${ty}%) scale(${sc}); transform-origin: center center;">`;
+        const px = Math.max(0, Math.min(100, typeof posX === "number" ? posX : 50));
+        const py = Math.max(0, Math.min(100, typeof posY === "number" ? posY : 50));
+        const sc = Math.max(1, typeof scale === "number" ? scale : 1);
+        if (src) {
+          return `<img class="thumb-img" src="${src}" alt="${this.label} 썸네일" style="object-position: ${px}% ${py}%; transform: scale(${sc}); transform-origin: ${px}% ${py}%;">`;
+        }
         if (isFilteredEmpty) {
           const emptyText = this.emptyFilterLabels[this.currentTab] || "등록된 항목이 없습니다.";
           return `<span class="thumb-empty-hint">${emptyText}</span>`;
@@ -4327,12 +3951,12 @@
 
       buildPreviewCardMarkup(item) {
         const data = item || { image: "", name: "이름" };
-        const px = typeof data.thumbPosX === "number" ? data.thumbPosX : 50;
-        const py = typeof data.thumbPosY === "number" ? data.thumbPosY : 50;
-        const sc = typeof data.thumbScale === "number" ? data.thumbScale : 1;
-        const tx = px - 50;
-        const ty = py - 50;
-        const thumbHtml = data.image ? `<img src="${data.image}" alt="" style="object-position: 50% 50%; transform: translate(${tx}%, ${ty}%) scale(${sc}); transform-origin: center center;">` : "";
+        const px = Math.max(0, Math.min(100, typeof data.thumbPosX === "number" ? data.thumbPosX : 50));
+        const py = Math.max(0, Math.min(100, typeof data.thumbPosY === "number" ? data.thumbPosY : 50));
+        const sc = Math.max(1, typeof data.thumbScale === "number" ? data.thumbScale : 1);
+        const thumbHtml = data.image
+          ? `<img src="${data.image}" alt="" style="object-position: ${px}% ${py}%; transform: scale(${sc}); transform-origin: ${px}% ${py}%;">`
+          : "";
         return `
           <div class="side-preview-thumb">${thumbHtml}</div>
           <div class="side-preview-name">${data.name || "이름"}</div>
@@ -4343,9 +3967,7 @@
         const keys = Object.keys(this.tagLabels);
         const fallbackTag = keys.includes(this.currentTab) ? this.currentTab : keys[0];
         const activeTag = item ? item.tag : fallbackTag;
-        this.tagButtons.forEach((btn) => {
-          btn.classList.toggle("active", btn.dataset.tag === activeTag);
-        });
+        this.tagButtons.forEach((btn) => btn.classList.toggle("active", btn.dataset.tag === activeTag));
       }
 
       setCurrentSlideTag(tag) {
@@ -4363,9 +3985,7 @@
 
         this.sortItemsByName(targetItem);
         const updatedList = this.getFilteredItems();
-        if (this.currentSlide >= updatedList.length) {
-          this.currentSlide = Math.max(0, updatedList.length - 1);
-        }
+        if (this.currentSlide >= updatedList.length) this.currentSlide = Math.max(0, updatedList.length - 1);
         this.renderSlide(0);
       }
 
@@ -4404,8 +4024,8 @@
         } else {
           const curX = typeof item.thumbPosX === "number" ? item.thumbPosX : 50;
           const curY = typeof item.thumbPosY === "number" ? item.thumbPosY : 50;
-          item.thumbPosX = Math.max(-50, Math.min(150, Math.round(curX + dx)));
-          item.thumbPosY = Math.max(-50, Math.min(150, Math.round(curY + dy)));
+          item.thumbPosX = Math.max(0, Math.min(100, Math.round(curX + dx)));
+          item.thumbPosY = Math.max(0, Math.min(100, Math.round(curY + dy)));
         }
         this.applyThumbTransform(item);
         this.updateThumbPosOverlay(item);
@@ -4416,7 +4036,7 @@
         const item = this.getActiveItem();
         if (!item || !item.image) return;
         const curScale = typeof item.thumbScale === "number" ? item.thumbScale : 1;
-        item.thumbScale = Math.max(0.2, Math.min(4.0, Math.round((curScale + delta) * 10) / 10));
+        item.thumbScale = Math.max(1.0, Math.min(4.0, Math.round((curScale + delta) * 10) / 10));
         this.applyThumbTransform(item);
         this.updateThumbPosOverlay(item);
       }
@@ -4424,20 +4044,16 @@
       applyThumbTransform(item) {
         const img = this.thumbMediaSlot.querySelector("img.thumb-img");
         if (!img) return;
-        const px = typeof item.thumbPosX === "number" ? item.thumbPosX : 50;
-        const py = typeof item.thumbPosY === "number" ? item.thumbPosY : 50;
-        const sc = typeof item.thumbScale === "number" ? item.thumbScale : 1;
-        const tx = px - 50;
-        const ty = py - 50;
-        img.style.objectPosition = "50% 50%";
-        img.style.transform = `translate(${tx}%, ${ty}%) scale(${sc})`;
-        img.style.transformOrigin = "center center";
+        const px = Math.max(0, Math.min(100, typeof item.thumbPosX === "number" ? item.thumbPosX : 50));
+        const py = Math.max(0, Math.min(100, typeof item.thumbPosY === "number" ? item.thumbPosY : 50));
+        const sc = Math.max(1, typeof item.thumbScale === "number" ? item.thumbScale : 1);
+        img.style.objectPosition = `${px}% ${py}%`;
+        img.style.transform = `scale(${sc})`;
+        img.style.transformOrigin = `${px}% ${py}%`;
       }
 
-      updateThumbPosOverlay(item) {
-        if (typeof syncAdminThumbControls === "function") {
-          syncAdminThumbControls();
-        }
+      updateThumbPosOverlay() {
+        if (typeof syncAdminThumbControls === "function") syncAdminThumbControls();
       }
 
       syncNameFromEditor() {
@@ -4500,9 +4116,7 @@
         if (list.length === 0) {
           this.currentSlide = 0;
           this.thumbMediaSlot.innerHTML = this.buildThumbMarkup("", true);
-          if (typeof this.updateThumbPosOverlay === "function") {
-            this.updateThumbPosOverlay(null);
-          }
+          this.updateThumbPosOverlay(null);
           this.nameInputField.innerText = "";
           this.nameInputField.contentEditable = "false";
           this.indicatorEl.textContent = "0 / 0";
@@ -4515,9 +4129,7 @@
         const currentItem = list[this.currentSlide];
 
         this.thumbMediaSlot.innerHTML = this.buildThumbMarkup(currentItem.image, false, currentItem.thumbPosX, currentItem.thumbPosY, currentItem.thumbScale);
-        if (typeof this.updateThumbPosOverlay === "function") {
-          this.updateThumbPosOverlay(currentItem);
-        }
+        this.updateThumbPosOverlay(currentItem);
         if (document.activeElement !== this.nameInputField) {
           this.nameInputField.innerText = currentItem.name || "이름";
         }
@@ -4683,9 +4295,7 @@
           title: this.titleEl.innerHTML,
           items: this.items.map((x) => ({ ...x }))
         };
-        if (this.hasNoticeBox && this.noticeEl) {
-          payload.statusNotice = this.noticeEl.innerHTML;
-        }
+        if (this.hasNoticeBox && this.noticeEl) payload.statusNotice = this.noticeEl.innerHTML;
         localStorage.setItem(this.storageKey, JSON.stringify(payload));
       }
 
@@ -4694,9 +4304,7 @@
           if (this.isAdmin) setTargetSection(this);
         });
 
-        this.filterTabs.forEach((btn) => {
-          btn.addEventListener("click", () => this.switchTab(btn.dataset.tab));
-        });
+        this.filterTabs.forEach((btn) => btn.addEventListener("click", () => this.switchTab(btn.dataset.tab)));
 
         this.prevPreviewCard.addEventListener("click", () => this.moveSlide(-1));
         this.nextPreviewCard.addEventListener("click", () => this.moveSlide(1));
@@ -4710,54 +4318,10 @@
         });
 
         this.tagSelector.addEventListener("click", (e) => e.stopPropagation());
-        this.tagButtons.forEach((btn) => {
-          btn.addEventListener("click", () => this.setCurrentSlideTag(btn.dataset.tag));
-        });
+        this.tagButtons.forEach((btn) => btn.addEventListener("click", () => this.setCurrentSlideTag(btn.dataset.tag)));
 
         this.mediaSelector.addEventListener("click", (e) => e.stopPropagation());
-        this.mediaButtons.forEach((btn) => {
-          btn.addEventListener("click", () => this.editMediaImage(btn.dataset.media));
-        });
-
-        // 썸네일 위치 조정 UI 생성 (관리자 모드 + 이미지 등록 시 표시)
-        const thumbArea = this.root.querySelector(".center-thumb-area");
-        if (thumbArea) {
-          const overlay = document.createElement("div");
-          overlay.className = "thumb-pos-overlay";
-          overlay.innerHTML = `
-            <span>위치</span>
-            <button type="button" class="thumb-pos-btn" data-pos="up" title="위로">↑</button>
-            <button type="button" class="thumb-pos-btn" data-pos="down" title="아래로">↓</button>
-            <button type="button" class="thumb-pos-btn" data-pos="left" title="왼쪽">←</button>
-            <button type="button" class="thumb-pos-btn" data-pos="right" title="오른쪽">→</button>
-            <span class="thumb-pos-label" data-role="pos-label">50% / 50%</span>
-            <span style="margin-left:4px;">크기</span>
-            <button type="button" class="thumb-pos-btn" data-scale="down" title="축소">-</button>
-            <span class="thumb-pos-label" data-role="scale-label" style="min-width:36px;">100%</span>
-            <button type="button" class="thumb-pos-btn" data-scale="up" title="확대">+</button>
-            <button type="button" class="thumb-pos-btn" data-pos="reset" title="중앙/100% 초기화">초기화</button>
-          `;
-          overlay.addEventListener("click", (e) => e.stopPropagation());
-          overlay.addEventListener("mousedown", (e) => e.stopPropagation());
-          overlay.querySelectorAll(".thumb-pos-btn").forEach((btn) => {
-            btn.addEventListener("click", (e) => {
-              e.stopPropagation();
-              const dir = btn.dataset.pos;
-              const scaleDir = btn.dataset.scale;
-              if (dir === "up") this.adjustThumbPos(0, -5);
-              else if (dir === "down") this.adjustThumbPos(0, 5);
-              else if (dir === "left") this.adjustThumbPos(-5, 0);
-              else if (dir === "right") this.adjustThumbPos(5, 0);
-              else if (dir === "reset") this.adjustThumbPos(0, 0, true);
-              else if (scaleDir === "down") this.adjustThumbScale(-0.1);
-              else if (scaleDir === "up") this.adjustThumbScale(0.1);
-            });
-          });
-          thumbArea.appendChild(overlay);
-          this.thumbPosOverlay = overlay;
-          this.thumbPosLabel = overlay.querySelector('[data-role="pos-label"]');
-          this.thumbScaleLabel = overlay.querySelector('[data-role="scale-label"]');
-        }
+        this.mediaButtons.forEach((btn) => btn.addEventListener("click", () => this.editMediaImage(btn.dataset.media)));
 
         this.captionArea.addEventListener("click", (e) => {
           if (this.isAdmin) e.stopPropagation();
@@ -4778,9 +4342,7 @@
         this.compareCard.addEventListener("click", (e) => e.stopPropagation());
         this.compareCloseBtn.addEventListener("click", () => this.closeComparePanel());
 
-        this.compareModeBtns.forEach((btn) => {
-          btn.addEventListener("click", () => this.switchCompareMode(btn.dataset.mode));
-        });
+        this.compareModeBtns.forEach((btn) => btn.addEventListener("click", () => this.switchCompareMode(btn.dataset.mode)));
 
         this.compareStage.addEventListener("mousemove", (e) => this.updateSplitFromClientX(e.clientX));
         this.compareStage.addEventListener("touchmove", (e) => {
@@ -4800,393 +4362,99 @@
       }
     });
 
-    targetNoticeBtn.addEventListener("click", () => {
-      if (isGlobalAdmin && requiredNoticeController) setTargetSection(requiredNoticeController);
-    });
-
-    targetProcessBtn.addEventListener("click", () => {
-      if (isGlobalAdmin && processController) setTargetSection(processController);
-    });
-
-    targetOwnedBtn.addEventListener("click", () => {
-      if (isGlobalAdmin && ownedController) setTargetSection(ownedController);
-    });
-
-    targetPortfolioBtn.addEventListener("click", () => {
-      if (isGlobalAdmin && portfolioController) setTargetSection(portfolioController);
-    });
-
-    targetPersonalBtn.addEventListener("click", () => {
-      if (isGlobalAdmin && personalController) setTargetSection(personalController);
-    });
-
-    targetInquiryBtn.addEventListener("click", () => {
-      if (isGlobalAdmin && inquiryController) setTargetSection(inquiryController);
-    });
+    targetNoticeBtn.addEventListener("click", () => { if (isGlobalAdmin && requiredNoticeController) setTargetSection(requiredNoticeController); });
+    targetProcessBtn.addEventListener("click", () => { if (isGlobalAdmin && processController) setTargetSection(processController); });
+    targetOwnedBtn.addEventListener("click", () => { if (isGlobalAdmin && ownedController) setTargetSection(ownedController); });
+    targetPortfolioBtn.addEventListener("click", () => { if (isGlobalAdmin && portfolioController) setTargetSection(portfolioController); });
+    targetPersonalBtn.addEventListener("click", () => { if (isGlobalAdmin && personalController) setTargetSection(personalController); });
+    targetInquiryBtn.addEventListener("click", () => { if (isGlobalAdmin && inquiryController) setTargetSection(inquiryController); });
 
     const DEFAULT_REQUIRED_NOTICE_ITEMS = [
-        {
-                "title": "01  작업 안내",
-                "content": "- 원활한 작업 진행을 위해 <b>결제 전 문의</b> 부탁드립니다\n- 모든 작업은 <b>입금 순서</b>에 따라 진행됩니다\n- 사용 예정인 BOOTH 파츠가 방송 사용 가능한 아이템인지 사전에 확인해주세요\n- 작업에 사용하는 모든 파츠는 의뢰자와 작가 <b>양측 보유가 원칙</b>으로\n&nbsp; &nbsp;작가가 보유하지 않은 파츠를 사용 하실 경우, BOOTH 선물하기 기능을 통해 전달해주셔야 작업이 가능합니다\n&nbsp; <font color=\"#d93829\"><b>(해당 사항을 준수하지 않아 발생하는 문제에 대해 작가는 책임지지 않습니다)</b></font><div>- 페이셜 작업이 시작된 이후에는 <b>성형 수정 및 얼굴 메이크업 텍스처 변경이 불가능</b> 합니다</div>",
-                "isOpen": true
-        },
-        {
-                "title": "02  작업 수정",
-                "content": "- 자잘한 수정은 횟수 제한 없이 가능하나, <b>수정 요청이 과도하게 많아질 경우</b> 추기 비용이 발생할 수 있습니다\n- 작업을 <b>처음부터 다시 진행</b>해야 하는 큰 수정의 경우 추가 비용이 발생할 수 있으며, 수정 범위에 따라 추가 비용이 달라질 수 있습니다",
-                "isOpen": false
-        },
-        {
-                "title": "03  작업물 및 파일",
-                "content": "- 작업 완료 후 파일은 선택하신 패키지에 따라 <b>.vsfavatar</b> 또는 <b>.warudo</b> 러 제공됩니다<div>- Unity 패키지 결제 시 패키지에는 <b>FBX 파일이 포함되지 않습니다</b> (요청 시 별도 제공 가능)</div>",
-                "isOpen": false
-        },
-        {
-                "title": "04  작업 파일 보관",
-                "content": "- 최종본 전달 후 <b>3개월 이상</b> 추가 작업이 없을 경우 작업 데이터는 정리과정에서 삭제될 수 있습니다<div>- 작업 데이터가 정리된 후에는 <b>파일 복구 및 수정이 불가능</b>합니다</div><div>- 보관을 원하실 경우 유니티 패키지 구매를 권장드립니다</div>",
-                "isOpen": false
-        },
-        {
-                "title": "05  포트폴리오",
-                "content": "- 완성된 작업물은 작가의 포트폴리오에 활용될 수 있습니다<div>- 비공개를 원하실 경우 포트폴리오 비공개 옵션을 선택해주세요</div>",
-                "isOpen": false
-        }
-];
+      {
+        "title": "01  작업 안내",
+        "content": "- 원활한 작업 진행을 위해 <b>결제 전 문의</b> 부탁드립니다\n- 모든 작업은 <b>입금 순서</b>에 따라 진행됩니다\n- 사용 예정인 BOOTH 파츠가 방송 사용 가능한 아이템인지 사전에 확인해주세요\n- 작업에 사용하는 모든 파츠는 의뢰자와 작가 <b>양측 보유가 원칙</b>으로\n&nbsp; &nbsp;작가가 보유하지 않은 파츠를 사용 하실 경우, BOOTH 선물하기 기능을 통해 전달해주셔야 작업이 가능합니다\n&nbsp; <font color=\"#d93829\"><b>(해당 사항을 준수하지 않아 발생하는 문제에 대해 작가는 책임지지 않습니다)</b></font><div>- 페이셜 작업이 시작된 이후에는 <b>성형 수정 및 얼굴 메이크업 텍스처 변경이 불가능</b> 합니다</div>",
+        "isOpen": true
+      },
+      {
+        "title": "02  작업 수정",
+        "content": "- 자잘한 수정은 횟수 제한 없이 가능하나, <b>수정 요청이 과도하게 많아질 경우</b> 추기 비용이 발생할 수 있습니다\n- 작업을 <b>처음부터 다시 진행</b>해야 하는 큰 수정의 경우 추가 비용이 발생할 수 있으며, 수정 범위에 따라 추가 비용이 달라질 수 있습니다",
+        "isOpen": false
+      },
+      {
+        "title": "03  작업물 및 파일",
+        "content": "- 작업 완료 후 파일은 선택하신 패키지에 따라 <b>.vsfavatar</b> 또는 <b>.warudo</b> 러 제공됩니다<div>- Unity 패키지 결제 시 패키지에는 <b>FBX 파일이 포함되지 않습니다</b> (요청 시 별도 제공 가능)</div>",
+        "isOpen": false
+      },
+      {
+        "title": "04  작업 파일 보관",
+        "content": "- 최종본 전달 후 <b>3개월 이상</b> 추가 작업이 없을 경우 작업 데이터는 정리과정에서 삭제될 수 있습니다<div>- 작업 데이터가 정리된 후에는 <b>파일 복구 및 수정이 불가능</b>합니다</div><div>- 보관을 원하실 경우 유니티 패키지 구매를 권장드립니다</div>",
+        "isOpen": false
+      },
+      {
+        "title": "05  포트폴리오",
+        "content": "- 완성된 작업물은 작가의 포트폴리오에 활용될 수 있습니다<div>- 비공개를 원하실 경우 포트폴리오 비공개 옵션을 선택해주세요</div>",
+        "isOpen": false
+      }
+    ];
 
     const DEFAULT_PROCESS_STEPS = [
-        {
-                "title": "문의 및 상담",
-                "desc": ""
-        },
-        {
-                "title": "주문 및 결제",
-                "desc": ""
-        },
-        {
-                "title": "성형 작업",
-                "desc": "1차 컨펌"
-        },
-        {
-                "title": "페이셜 작업",
-                "desc": "2차 컨펌"
-        },
-        {
-                "title": "뚜따",
-                "desc": ""
-        },
-        {
-                "title": "최종 작업물 전달",
-                "desc": ""
-        }
-];
+      { "title": "문의 및 상담", "desc": "" },
+      { "title": "주문 및 결제", "desc": "" },
+      { "title": "성형 작업", "desc": "1차 컨펌" },
+      { "title": "페이셜 작업", "desc": "2차 컨펌" },
+      { "title": "뚜따", "desc": "" },
+      { "title": "최종 작업물 전달", "desc": "" }
+    ];
 
     const DEFAULT_OWNED_AVATARS = [
-        {
-                "name": "마누카",
-                "image": "https://booth.pximg.net/8a7426aa-ba62-4ef0-9e7d-2c8ea96e7c9b/i/5058077/a18424fe-a56e-411a-9c47-27c56909593c_base_resized.jpg"
-        },
-        {
-                "name": "시나노",
-                "image": "https://booth.pximg.net/ed52788c-0b3b-4e38-9ded-1e5797daf0ef/i/6106863/07bd77df-a8ee-4244-8c4e-16cf7cb584bb_base_resized.jpg"
-        },
-        {
-                "name": "시오",
-                "image": "https://booth.pximg.net/817e9a9a-020c-4fac-8b21-96f80d6e25cb/i/5650156/b620a7e2-feae-4c1c-a9da-0364bec82400_base_resized.jpg"
-        },
-        {
-                "name": "루루네",
-                "image": "https://booth.pximg.net/96d1d589-6879-4d30-8891-a2c6b8d64186/i/5957830/a4e0ae5b-7797-448b-80b1-e852c861e080_base_resized.jpg"
-        },
-        {
-                "name": "아이리",
-                "image": "https://booth.pximg.net/f420c992-4225-4ce0-b751-3a4acdceaab6/i/6082686/81021dbd-ca83-4c3b-8868-230e780b63a3_base_resized.jpg"
-        },
-        {
-                "name": "코마노",
-                "image": "https://booth.pximg.net/a724e93d-5634-41cf-ac1f-8f8985536a5a/i/5260363/051a65d4-583a-439b-add8-5170e4fcd25f_base_resized.jpg"
-        },
-        {
-                "name": "키펠",
-                "image": "https://booth.pximg.net/c80ffe79-d9d7-4481-bc64-40d80bcd71e6/i/5813187/9163df6c-cc4e-4a07-ace2-d22e3be58be8_base_resized.jpg"
-        }
-];
+      { "name": "마누카", "image": "https://booth.pximg.net/8a7426aa-ba62-4ef0-9e7d-2c8ea96e7c9b/i/5058077/a18424fe-a56e-411a-9c47-27c56909593c_base_resized.jpg" },
+      { "name": "시나노", "image": "https://booth.pximg.net/ed52788c-0b3b-4e38-9ded-1e5797daf0ef/i/6106863/07bd77df-a8ee-4244-8c4e-16cf7cb584bb_base_resized.jpg" },
+      { "name": "시오", "image": "https://booth.pximg.net/817e9a9a-020c-4fac-8b21-96f80d6e25cb/i/5650156/b620a7e2-feae-4c1c-a9da-0364bec82400_base_resized.jpg" },
+      { "name": "루루네", "image": "https://booth.pximg.net/96d1d589-6879-4d30-8891-a2c6b8d64186/i/5957830/a4e0ae5b-7797-448b-80b1-e852c861e080_base_resized.jpg" },
+      { "name": "아이리", "image": "https://booth.pximg.net/f420c992-4225-4ce0-b751-3a4acdceaab6/i/6082686/81021dbd-ca83-4c3b-8868-230e780b63a3_base_resized.jpg" },
+      { "name": "코마노", "image": "https://booth.pximg.net/a724e93d-5634-41cf-ac1f-8f8985536a5a/i/5260363/051a65d4-583a-439b-add8-5170e4fcd25f_base_resized.jpg" },
+      { "name": "키펠", "image": "https://booth.pximg.net/c80ffe79-d9d7-4481-bc64-40d80bcd71e6/i/5813187/9163df6c-cc4e-4a07-ace2-d22e3be58be8_base_resized.jpg" }
+    ];
 
     const DEFAULT_PORTFOLIO_ITEMS = [
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%8B%A8%EB%A7%9D%EC%B0%8C.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%8B%A8%EB%A7%9D%EC%B0%8C.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "단망찌님",
-                "tag": "female"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%8B%A8%EC%B2%AD%EC%9B%94.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%8B%A8%EC%B2%AD%EC%9B%94.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "단청월님",
-                "tag": "male"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%9D%BC%EC%9D%B4%EC%A6%88.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true",
-                "afterImage": "",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 55,
-                "thumbScale": 1,
-                "name": "라**님",
-                "tag": "male"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A3%A8%EB%A5%B4.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A3%A8%EB%A5%B4.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 55,
-                "thumbScale": 1,
-                "name": "루르님",
-                "tag": "male"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A6%AC%EC%98%A4%ED%88%AC.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A6%AC%EC%98%A4%ED%88%AC.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 55,
-                "thumbScale": 1,
-                "name": "리오투님",
-                "tag": "male"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%84%A4%EC%98%A8.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true",
-                "afterImage": "",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 60,
-                "thumbScale": 1,
-                "name": "설온님",
-                "tag": "male"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%86%A1%EC%9B%8C%EB%9F%89.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%86%A1%EC%9B%8C%EB%9F%89.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "송워량님",
-                "tag": "female"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%9A%94%EC%BD%94%EB%A7%81.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%ED%82%A4%ED%8E%A0.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%9A%94%EC%BD%94%EB%A7%81.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 55,
-                "thumbScale": 1,
-                "name": "요코링님",
-                "tag": "female"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%9D%B4%EB%88%84%ED%98%95.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%9D%B4%EB%88%84%ED%98%95.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "이누형님",
-                "tag": "male"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%B1%A0%EC%BD%94%EC%95%BC.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%B1%A0%EC%BD%94%EC%95%BC.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "챠코야님",
-                "tag": "female"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%ED%83%9C%ED%98%B8.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%ED%83%9C%ED%98%B8.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "태호님",
-                "tag": "male"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%ED%98%B8%EC%95%BC.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%ED%95%98%ED%91%B8%ED%98%B8%EC%95%BC.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "하푸호야님",
-                "tag": "male"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/yoozy.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%9A%94%EC%B0%8C.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "yozzy님",
-                "tag": "female"
-        }
-];
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%8B%A8%EB%A7%9D%EC%B0%8C.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%8B%A8%EB%A7%9D%EC%B0%8C.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "단망찌님", "tag": "female" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%8B%A8%EC%B2%AD%EC%9B%94.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%8B%A8%EC%B2%AD%EC%9B%94.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "단청월님", "tag": "male" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%9D%BC%EC%9D%B4%EC%A6%88.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true", "afterImage": "", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 55, "thumbScale": 1, "name": "라**님", "tag": "male" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A3%A8%EB%A5%B4.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A3%A8%EB%A5%B4.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 55, "thumbScale": 1, "name": "루르님", "tag": "male" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A6%AC%EC%98%A4%ED%88%AC.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A6%AC%EC%98%A4%ED%88%AC.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 55, "thumbScale": 1, "name": "리오투님", "tag": "male" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%84%A4%EC%98%A8.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true", "afterImage": "", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 60, "thumbScale": 1, "name": "설온님", "tag": "male" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%86%A1%EC%9B%8C%EB%9F%89.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%86%A1%EC%9B%8C%EB%9F%89.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "송워량님", "tag": "female" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%9A%94%EC%BD%94%EB%A7%81.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%ED%82%A4%ED%8E%A0.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%9A%94%EC%BD%94%EB%A7%81.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 55, "thumbScale": 1, "name": "요코링님", "tag": "female" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%9D%B4%EB%88%84%ED%98%95.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%9D%B4%EB%88%84%ED%98%95.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "이누형님", "tag": "male" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%B1%A0%EC%BD%94%EC%95%BC.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%B1%A0%EC%BD%94%EC%95%BC.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "챠코야님", "tag": "female" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%ED%83%9C%ED%98%B8.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%ED%83%9C%ED%98%B8.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "태호님", "tag": "male" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%ED%98%B8%EC%95%BC.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%BD%94%EB%A7%88%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%ED%95%98%ED%91%B8%ED%98%B8%EC%95%BC.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "하푸호야님", "tag": "male" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/yoozy.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%9A%94%EC%B0%8C.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "yozzy님", "tag": "female" }
+    ];
 
     const DEFAULT_PERSONAL_ITEMS = [
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A7%88%EB%88%84%EC%B9%B4A.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A7%88%EB%88%84%EC%B9%B4.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2001.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "개인작01 · 마누카",
-                "tag": "completed"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A7%88%EB%88%84%EC%B9%B4B.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A7%88%EB%88%84%EC%B9%B4.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2002.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "개인작02 · 마누카",
-                "tag": "completed"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%8B%9C%EB%82%98%EB%85%B8A.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2003.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "개인작03 · 시나노",
-                "tag": "completed"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%8B%9C%EB%82%98%EB%85%B8B.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2004.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "개인작04 · 시나노",
-                "tag": "completed"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%8B%9C%EB%82%98%EB%85%B8C.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2005.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "개인작05 · 시나노",
-                "tag": "completed"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A7%88%EB%88%84%EC%B9%B4C.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A7%88%EB%88%84%EC%B9%B4.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2006.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "개인작06 · 마누카",
-                "tag": "completed"
-        },
-        {
-                "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%8B%9C%EB%82%98%EB%85%B8D.png?raw=true",
-                "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true",
-                "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2007.png?raw=true",
-                "facialVideo": "",
-                "thumbPosX": 50,
-                "thumbPosY": 50,
-                "thumbScale": 1,
-                "name": "개인작07 · 시니노",
-                "tag": "completed"
-        }
-];
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A7%88%EB%88%84%EC%B9%B4A.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A7%88%EB%88%84%EC%B9%B4.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2001.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "개인작01 · 마누카", "tag": "completed" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A7%88%EB%88%84%EC%B9%B4B.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A7%88%EB%88%84%EC%B9%B4.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2002.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "개인작02 · 마누카", "tag": "completed" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%8B%9C%EB%82%98%EB%85%B8A.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2003.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "개인작03 · 시나노", "tag": "completed" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%8B%9C%EB%82%98%EB%85%B8B.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2004.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "개인작04 · 시나노", "tag": "completed" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%8B%9C%EB%82%98%EB%85%B8C.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2005.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "개인작05 · 시나노", "tag": "completed" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EB%A7%88%EB%88%84%EC%B9%B4C.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EB%A7%88%EB%88%84%EC%B9%B4.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2006.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "개인작06 · 마누카", "tag": "completed" },
+      { "image": "https://raw.githubusercontent.com/hingguri55/Artmug-portfolio/main/%EC%8B%9C%EB%82%98%EB%85%B8D.png?raw=true", "beforeImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EC%8B%9C%EB%82%98%EB%85%B8.png?raw=true", "afterImage": "https://raw.githubusercontent.com/hingguri55/B-A/main/%EA%B0%9C%EC%9D%B8%EC%9E%91%2007.png?raw=true", "facialVideo": "", "thumbPosX": 50, "thumbPosY": 50, "thumbScale": 1, "name": "개인작07 · 시니노", "tag": "completed" }
+    ];
 
     const DEFAULT_INQUIRY_ITEMS = [
-        {
-                "id": "inq-nickname",
-                "type": "textarea",
-                "label": "닉네임 · 방송국 링크",
-                "placeholder": "데뷔 전이신 경우, 예정 닉네임 · 데뷔 날짜 · 활동 플랫폼을 기재해주세요",
-                "tall": false
-        },
-        {
-                "id": "inq-content",
-                "type": "textarea",
-                "label": "신청 내용",
-                "placeholder": "ex) 와루도 패키지 마누카로 진행 원합니다",
-                "tall": false
-        },
-        {
-                "id": "inq-discord",
-                "type": "textarea",
-                "label": "디스코드 사용 여부",
-                "placeholder": "미사용 시, 작업물 수령용 이메일 주소를 기재해주세요",
-                "tall": false
-        },
-        {
-                "id": "inq-agree",
-                "type": "radio",
-                "label": "필독 사항 및 환불 규정에 동의하십니까?",
-                "placeholder": "",
-                "tall": false,
-                "options": [
-                        "예",
-                        "아니오"
-                ]
-        },
-        {
-                "id": "inq-extra",
-                "type": "textarea",
-                "label": "추가 문의사항",
-                "placeholder": "",
-                "tall": true
-        }
-];
+      { "id": "inq-nickname", "type": "textarea", "label": "닉네임 · 방송국 링크", "placeholder": "데뷔 전이신 경우, 예정 닉네임 · 데뷔 날짜 · 활동 플랫폼을 기재해주세요", "tall": false },
+      { "id": "inq-content", "type": "textarea", "label": "신청 내용", "placeholder": "ex) 와루도 패키지 마누카로 진행 원합니다", "tall": false },
+      { "id": "inq-discord", "type": "textarea", "label": "디스코드 사용 여부", "placeholder": "미사용 시, 작업물 수령용 이메일 주소를 기재해주세요", "tall": false },
+      { "id": "inq-agree", "type": "radio", "label": "필독 사항 및 환불 규정에 동의하십니까?", "placeholder": "", "tall": false, "options": ["예", "아니오"] },
+      { "id": "inq-extra", "type": "textarea", "label": "추가 문의사항", "placeholder": "", "tall": true }
+    ];
 
     window.addEventListener("DOMContentLoaded", () => {
       loadProfileData();
-
       requiredNoticeController = new RequiredNoticeAccordionSection(DEFAULT_REQUIRED_NOTICE_ITEMS);
-
       processController = new ProcessSection(DEFAULT_PROCESS_STEPS);
-
       ownedController = new OwnedAvatarsSection(DEFAULT_OWNED_AVATARS);
-
       portfolioController = new ShowcaseSection({
         id: "portfolio",
         label: "포트폴리오",
@@ -5195,13 +4463,9 @@
         defaultTab: "all",
         hasNoticeBox: false,
         tagLabels: { female: "여캐", male: "남캐" },
-        emptyFilterLabels: {
-          female: "여캐로 지정된 항목이 없습니다.",
-          male: "남캐로 지정된 항목이 없습니다."
-        },
+        emptyFilterLabels: { female: "여캐로 지정된 항목이 없습니다.", male: "남캐로 지정된 항목이 없습니다." },
         initialItems: DEFAULT_PORTFOLIO_ITEMS
       });
-
       personalController = new ShowcaseSection({
         id: "personal",
         label: "개인작",
@@ -5210,44 +4474,28 @@
         defaultTab: "available",
         hasNoticeBox: true,
         tagLabels: { available: "분양 중", completed: "분양 완료" },
-        emptyFilterLabels: {
-          available: "분양 중인 항목이 없습니다.",
-          completed: "분양 완료된 항목이 없습니다."
-        },
+        emptyFilterLabels: { available: "분양 중인 항목이 없습니다.", completed: "분양 완료된 항목이 없습니다." },
         initialItems: DEFAULT_PERSONAL_ITEMS
       });
-
       inquiryController = new InquiryFormSection();
     });
 
     addBoxBtn.addEventListener("click", () => {
       if (!isGlobalAdmin || !targetController) return;
-      if (targetController.id === "inquiry-form") {
-        targetController.addFieldItem("textarea");
-      } else if (targetController.id === "required-notice") {
-        targetController.addAccordionItem();
-      } else if (targetController.id === "process") {
-        targetController.addStepItem();
-      } else if (targetController.id === "owned") {
-        targetController.addAvatarItem();
-      } else {
-        targetController.addSlideBox();
-      }
+      if (targetController.id === "inquiry-form") targetController.addFieldItem("textarea");
+      else if (targetController.id === "required-notice") targetController.addAccordionItem();
+      else if (targetController.id === "process") targetController.addStepItem();
+      else if (targetController.id === "owned") targetController.addAvatarItem();
+      else targetController.addSlideBox();
     });
 
     delBoxBtn.addEventListener("click", () => {
       if (!isGlobalAdmin || !targetController) return;
-      if (targetController.id === "inquiry-form") {
-        targetController.deleteFieldItem();
-      } else if (targetController.id === "required-notice") {
-        targetController.deleteAccordionItem();
-      } else if (targetController.id === "process") {
-        targetController.deleteSelectedStepItem();
-      } else if (targetController.id === "owned") {
-        targetController.deleteSelectedAvatarItem();
-      } else {
-        targetController.deleteCurrentSlideBox();
-      }
+      if (targetController.id === "inquiry-form") targetController.deleteFieldItem();
+      else if (targetController.id === "required-notice") targetController.deleteAccordionItem();
+      else if (targetController.id === "process") targetController.deleteSelectedStepItem();
+      else if (targetController.id === "owned") targetController.deleteSelectedAvatarItem();
+      else targetController.deleteCurrentSlideBox();
     });
 
     if (changePwBtn) {
@@ -5255,33 +4503,20 @@
         if (!isGlobalAdmin) return;
         const currentCheck = prompt("현재 관리자 비밀번호를 입력하세요:");
         if (currentCheck === null) return;
-        if (currentCheck !== ADMIN_PW) {
-          alert("현재 비밀번호가 일치하지 않습니다.");
-          return;
-        }
+        if (currentCheck !== ADMIN_PW) { alert("현재 비밀번호가 일치하지 않습니다."); return; }
         const nextPw = prompt("새 관리자 비밀번호를 입력하세요:");
         if (nextPw === null) return;
         const trimmedNext = nextPw.trim();
-        if (!trimmedNext) {
-          alert("비밀번호는 공백일 수 없습니다.");
-          return;
-        }
+        if (!trimmedNext) { alert("비밀번호는 공백일 수 없습니다."); return; }
         const confirmPw = prompt("새 관리자 비밀번호를 한 번 더 입력하세요:");
         if (confirmPw === null) return;
-        if (trimmedNext !== confirmPw.trim()) {
-          alert("새 비밀번호가 서로 일치하지 않습니다.");
-          return;
-        }
+        if (trimmedNext !== confirmPw.trim()) { alert("새 비밀번호가 서로 일치하지 않습니다."); return; }
         ADMIN_PW = trimmedNext;
-        try {
-          localStorage.setItem(ADMIN_PW_STORAGE_KEY, ADMIN_PW);
-        } catch (_) {}
+        try { localStorage.setItem(ADMIN_PW_STORAGE_KEY, ADMIN_PW); } catch (_) {}
         alert("관리자 비밀번호가 변경되었습니다!\n[저장] 버튼을 누르면 코드에도 새 비밀번호가 반영됩니다.");
       });
     }
 
-
-    // 관리자 UI 내 썸네일 위치/크기 조절 버튼 이벤트
     const adminThumbControlsEl = document.getElementById("adminThumbControls");
     if (adminThumbControlsEl) {
       adminThumbControlsEl.querySelectorAll("[data-admin-pos]").forEach((btn) => {
@@ -5311,9 +4546,7 @@
       }
     }
 
-    closeAdminBtn.addEventListener("click", () => {
-      disableAllAdmin();
-    });
+    closeAdminBtn.addEventListener("click", () => disableAllAdmin());
 
     saveBtn.addEventListener("click", async () => {
       if (!isGlobalAdmin) return;
@@ -5324,19 +4557,11 @@
       if (portfolioController) portfolioController.saveToStorage();
       if (personalController) personalController.saveToStorage();
       if (inquiryController) inquiryController.saveToStorage();
-      try {
-        localStorage.setItem(ADMIN_PW_STORAGE_KEY, ADMIN_PW);
-      } catch (_) {}
+      try { localStorage.setItem(ADMIN_PW_STORAGE_KEY, ADMIN_PW); } catch (_) {}
       disableAllAdmin();
 
       const exportRoot = document.documentElement.cloneNode(true);
-      const dynamicIdsToClear = [
-        "requiredNoticeAccordionList",
-        "processStepsGrid",
-        "ownedTagRow",
-        "ownedAvatarTrack",
-        "inquirySimpleList"
-      ];
+      const dynamicIdsToClear = ["requiredNoticeAccordionList", "processStepsGrid", "ownedTagRow", "ownedAvatarTrack", "inquirySimpleList"];
       dynamicIdsToClear.forEach((id) => {
         const el = exportRoot.querySelector("#" + id);
         if (el) el.innerHTML = "";
@@ -5344,52 +4569,26 @@
 
       let cleanHtml = "<!DOCTYPE html>\n" + exportRoot.outerHTML;
       const newVersion = new Date().toISOString();
-      try {
-        localStorage.setItem(SITE_VERSION_KEY, newVersion);
-      } catch (_) {}
-      cleanHtml = cleanHtml.replace(
-        /const SITE_DATA_VERSION = "[^"]*";/,
-        () => `const SITE_DATA_VERSION = ${JSON.stringify(newVersion)};`
-      );
-      cleanHtml = cleanHtml.replace(
-        /let ADMIN_PW = "[^"]*";/,
-        () => `let ADMIN_PW = ${JSON.stringify(ADMIN_PW)};`
-      );
+      try { localStorage.setItem(SITE_VERSION_KEY, newVersion); } catch (_) {}
+      cleanHtml = cleanHtml.replace(/const SITE_DATA_VERSION = "[^"]*";/, () => `const SITE_DATA_VERSION = ${JSON.stringify(newVersion)};`);
+      cleanHtml = cleanHtml.replace(/let ADMIN_PW = "[^"]*";/, () => `let ADMIN_PW = ${JSON.stringify(ADMIN_PW)};`);
       if (requiredNoticeController && Array.isArray(requiredNoticeController.items)) {
-        cleanHtml = cleanHtml.replace(
-          /const DEFAULT_REQUIRED_NOTICE_ITEMS\s*=\s*\[[\s\S]*?\];/,
-          () => "const DEFAULT_REQUIRED_NOTICE_ITEMS = " + JSON.stringify(requiredNoticeController.items, null, 8) + ";"
-        );
+        cleanHtml = cleanHtml.replace(/const DEFAULT_REQUIRED_NOTICE_ITEMS\s*=\s*\[[\s\S]*?\];/, () => "const DEFAULT_REQUIRED_NOTICE_ITEMS = " + JSON.stringify(requiredNoticeController.items, null, 6) + ";");
       }
       if (processController && Array.isArray(processController.items)) {
-        cleanHtml = cleanHtml.replace(
-          /const DEFAULT_PROCESS_STEPS\s*=\s*\[[\s\S]*?\];/,
-          () => "const DEFAULT_PROCESS_STEPS = " + JSON.stringify(processController.items, null, 8) + ";"
-        );
+        cleanHtml = cleanHtml.replace(/const DEFAULT_PROCESS_STEPS\s*=\s*\[[\s\S]*?\];/, () => "const DEFAULT_PROCESS_STEPS = " + JSON.stringify(processController.items, null, 6) + ";");
       }
       if (ownedController && Array.isArray(ownedController.items)) {
-        cleanHtml = cleanHtml.replace(
-          /const DEFAULT_OWNED_AVATARS\s*=\s*\[[\s\S]*?\];/,
-          () => "const DEFAULT_OWNED_AVATARS = " + JSON.stringify(ownedController.items, null, 8) + ";"
-        );
+        cleanHtml = cleanHtml.replace(/const DEFAULT_OWNED_AVATARS\s*=\s*\[[\s\S]*?\];/, () => "const DEFAULT_OWNED_AVATARS = " + JSON.stringify(ownedController.items, null, 6) + ";");
       }
       if (portfolioController && Array.isArray(portfolioController.items)) {
-        cleanHtml = cleanHtml.replace(
-          /const DEFAULT_PORTFOLIO_ITEMS\s*=\s*\[[\s\S]*?\];/,
-          () => "const DEFAULT_PORTFOLIO_ITEMS = " + JSON.stringify(portfolioController.items, null, 8) + ";"
-        );
+        cleanHtml = cleanHtml.replace(/const DEFAULT_PORTFOLIO_ITEMS\s*=\s*\[[\s\S]*?\];/, () => "const DEFAULT_PORTFOLIO_ITEMS = " + JSON.stringify(portfolioController.items, null, 6) + ";");
       }
       if (personalController && Array.isArray(personalController.items)) {
-        cleanHtml = cleanHtml.replace(
-          /const DEFAULT_PERSONAL_ITEMS\s*=\s*\[[\s\S]*?\];/,
-          () => "const DEFAULT_PERSONAL_ITEMS = " + JSON.stringify(personalController.items, null, 8) + ";"
-        );
+        cleanHtml = cleanHtml.replace(/const DEFAULT_PERSONAL_ITEMS\s*=\s*\[[\s\S]*?\];/, () => "const DEFAULT_PERSONAL_ITEMS = " + JSON.stringify(personalController.items, null, 6) + ";");
       }
       if (inquiryController && Array.isArray(inquiryController.items)) {
-        cleanHtml = cleanHtml.replace(
-          /const DEFAULT_INQUIRY_ITEMS\s*=\s*\[[\s\S]*?\];/,
-          () => "const DEFAULT_INQUIRY_ITEMS = " + JSON.stringify(inquiryController.items, null, 8) + ";"
-        );
+        cleanHtml = cleanHtml.replace(/const DEFAULT_INQUIRY_ITEMS\s*=\s*\[[\s\S]*?\];/, () => "const DEFAULT_INQUIRY_ITEMS = " + JSON.stringify(inquiryController.items, null, 6) + ";");
       }
       await copyTextToClipboard(cleanHtml);
       alert("저장되었습니다!\n(변경된 비밀번호와 수정된 전체 HTML 코드가 클립보드에 자동 복사되었습니다.)");
@@ -5397,12 +4596,8 @@
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
-        if (portfolioController && portfolioController.compareBackdrop.classList.contains("open")) {
-          portfolioController.closeComparePanel();
-        }
-        if (personalController && personalController.compareBackdrop.classList.contains("open")) {
-          personalController.closeComparePanel();
-        }
+        if (portfolioController && portfolioController.compareBackdrop.classList.contains("open")) portfolioController.closeComparePanel();
+        if (personalController && personalController.compareBackdrop.classList.contains("open")) personalController.closeComparePanel();
       }
     });
 
@@ -5427,9 +4622,7 @@
       adminSidePanel.style.top = Math.max(0, Math.min(e.clientY - offsetY, maxTop)) + "px";
     });
 
-    document.addEventListener("mouseup", () => {
-      isDragging = false;
-    });
+    document.addEventListener("mouseup", () => { isDragging = false; });
   </script>
 
 </body></html>
